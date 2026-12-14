@@ -1,0 +1,14 @@
+.env
+db.sqlite3
+__pycache__/
+*.pyc
+venv/
+staticfiles/
+media/*
+!media/whatsapp_templates/
+!media/whatsapp_templates/*
+*.xlsx
+*.xls
+*.csv
+*failed_broadcast.txt
+

@@ -1,0 +1,13 @@
+{% extends "admin/change_list.html" %}
+{% block object-tools-items %}
+    {{ block.super }}
+    <li>
+        <a href="upload-excel/" class="addlink">Import Excel/CSV</a>
+    </li>
+    <li>
+        <a href="broadcast/" class="addlink" style="background-color: #10b981;">WhatsApp Broadcast</a>
+    </li>
+    <li>
+        <a href="live-chat/" class="addlink" style="background-color: #3b82f6;">Live Chat Dashboard</a>
+    </li>
+{% endblock %}
